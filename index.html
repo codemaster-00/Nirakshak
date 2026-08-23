@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Infrastructure -NIRAKSHAK></title>
+    <small>AI AI-Powered bridge health Monitoring</small>
+</head>
+
+<body>
+
+    <header>
+
+        <img src="sarathi.png.jpg"alt="sarathi Logo"class="logo">
+        <h1>Smart Infrastructure Guardian-NIRAKSHAK</h1>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#detection">AI Detection</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#reports">Reports</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <p>AI-Powered Bridge Health Monitoring System</p>
+
+    </header>
+
+    <main>
+
+       <!-- HERO SECTION -->
+       <section class="hero" id="about">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <span class="badge">
+                    AI-POWERED BRIDGE INSPECTION
+                </span>
+
+                <h2>
+                    Detect Bridge Defects Early
+                </h2>
+
+                <p>
+                    Upload a bridge image and let NIRAKSHAK
+                    analyze cracks, corrosion, deformation
+                    and other structural defects.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <label for="imageinput" class="upload-btn">
+                        📷 Upload Bridge Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="imageinput"
+                        accept="image/*"
+                        hidden
+                    >
+
+                    <button onclick="analyzeBridge()">
+                        🔍 Analyze Bridge
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI SUMMARY CARD -->
+
+         <div class="ai-summary-card">
+
+         <div class="card-header">
+        <span>AI INSPECTION</span>
+        <span class="status-dot">● WAITING</span>
+        </div>
+
+         <h3>Bridge Health Analysis</h3>
+
+    <div class="awaiting-analysis">
+
+        <div class="awaiting-icon">
+            📷
+        </div>
+
+        <h4>Awaiting Photo Upload</h4>
+
+        <p>
+            Please upload a bridge image to begin AI analysis.
+        </p>
+
+    </div>
+
+</div>
+
+    </section>
+
+
+    <!-- ================= AI DETECTION ================= -->
+    <section class="result" id="detection">
+
+        <div class="section-heading">
+            <span>AI VISION</span>
+            <h2>AI Inspection Result</h2>
+            <p>
+                Computer vision based structural inspection.
+            </p>
+        </div>
+
+
+        <div id="imagePreview">
+
+            <div class="empty-preview">
+                <div class="upload-icon">📷</div>
+
+                <h3>Bridge Image Preview</h3>
+
+                <p>
+                    Upload an image to start AI inspection.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- AI REPORT -->
+        <div id="resultBox">
+
+            <h3>Inspection Report</h3>
+
+            <p class="waiting-message">
+                📷 Please upload a bridge image and click
+                <strong>Analyze Bridge</strong> to generate the AI report.
+            </p>
+        
+        
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PREDICTION ================= -->
+    <section class="prediction">
+
+        <div class="section-heading">
+
+            <span>AI PREDICTION</span>
+
+            <h2>
+                Structural Health Prediction
+            </h2>
+
+            <p>
+                AI-assisted prediction of future bridge condition.
+            </p>
+
+        </div>
+
+
+        <div class="prediction-grid">
+
+            <div class="prediction-card">
+                <span>Current Condition</span>
+                <h3>Moderate</h3>
+                <p>
+                    Minor to moderate structural deterioration detected.
+                </p>
+            </div>
+
+            <div class="prediction-card">
+                <span>Future Risk</span>
+                <h3>Medium</h3>
+                <p>
+                    Regular inspection and maintenance recommended.
+                </p>
+            </div>
+
+            <div class="prediction-card">
+                <span>Remaining Life</span>
+                <h3>5.8 Years</h3>
+                <p>
+                    Estimated based on current sample analysis.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SOLUTION ================= -->
+    <section class="solution">
+
+        <div class="section-heading">
+
+            <span>RECOMMENDED ACTION</span>
+
+            <h2>
+                Maintenance & Recovery Solution
+            </h2>
+
+            <p>
+                Recommended actions based on detected structural issues.
+            </p>
+
+        </div>
+
+
+        <div class="solution-grid">
+
+            <div class="solution-card">
+                <div class="solution-icon">🔧</div>
+
+                <h3>Repair Cracks</h3>
+
+                <p>
+                    Seal and repair detected surface cracks
+                    to prevent further deterioration.
+                </p>
+            </div>
+
+
+            <div class="solution-card">
+                <div class="solution-icon">🛡️</div>
+
+                <h3>Corrosion Protection</h3>
+
+                <p>
+                    Apply suitable protective treatment
+                    to exposed structural components.
+                </p>
+            </div>
+
+
+            <div class="solution-card">
+                <div class="solution-icon">📅</div>
+
+                <h3>Regular Inspection</h3>
+
+                <p>
+                    Schedule periodic inspections to
+                    monitor structural health.
+                </p>
+            </div>
+
+
+            <div class="solution-card">
+                <div class="solution-icon">⚠️</div>
+
+                <h3>Early Warning</h3>
+
+                <p>
+                    Generate alerts when structural risk
+                    increases beyond safe limits.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DASHBOARD ================= -->
+    <section class="dashboard" id="dashboard">
+
+        <div class="section-heading">
+
+            <span>MONITORING</span>
+
+            <h2>Bridge Health Dashboard</h2>
+
+        </div>
+
+
+        <div class="dashboard-cards">
+
+            <div class="card">
+                <h3>Defect Detected</h3>
+                <p>Surface Crack</p>
+            </div>
+
+            <div class="card">
+                <h3>Risk Level</h3>
+                <p>Medium Risk</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Confidence</h3>
+                <p>96%</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining Life</h3>
+                <p>5.8 Years</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+    <section class="features">
+
+        <div class="section-heading">
+
+            <span>NIRAKSHAK TECHNOLOGY</span>
+
+            <h2>Smart Infrastructure Features</h2>
+
+        </div>
+
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>🔍 AI Crack Detection</h3>
+                <p>
+                    Detect cracks and structural defects
+                    using computer vision.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <h3>📡 Sensor Monitoring</h3>
+                <p>
+                    Monitor bridge health using
+                    real-time sensor data.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <h3>⚠️ Early Warning</h3>
+                <p>
+                    Identify potential structural risks
+                    before failure occurs.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🕒 Life Estimation</h3>
+                <p>
+                    Estimate remaining structural life
+                    based on inspection results.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= REPORTS ================= -->
+    <section class="reports" id="reports">
+
+        <div class="section-heading">
+
+            <span>DOCUMENTATION</span>
+
+            <h2>Inspection Reports</h2>
+
+            <p>
+                Generate and review AI-assisted bridge
+                inspection reports.
+            </p>
+
+        </div>
+
+        <button onclick="generateReport()">
+            📄 Generate Inspection Report
+        </button>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+
+    <h3>
+        Smart Infrastructure Guardian - NIRAKSHAK
+    </h3>
+
+    <p>
+        AI + Computer Vision + Structural Health Monitoring
+    </p>
+
+    <p>
+        © 2026 NIRAKSHAK. All Rights Reserved.
+    </p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
